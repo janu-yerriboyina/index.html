@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>IoT Product Management</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f7f9;
+    }
+
+    header {
+      background-color: #2c3e50;
+      color: white;
+      padding: 1rem;
+      text-align: center;
+    }
+
+    .container {
+      display: flex;
+      flex-wrap: wrap;
+      padding: 1rem;
+    }
+
+    .card {
+      background-color: white;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+      padding: 1rem;
+      margin: 1rem;
+      flex: 1 1 300px;
+    }
+
+    h2 {
+      margin-top: 0;
+    }
+
+    .device-list ul {
+      list-style: none;
+      padding-left: 0;
+    }
+
+    .device-list li {
+      padding: 0.5rem 0;
+      border-bottom: 1px solid #eee;
+    }
+
+    .status-panel {
+      font-size: 0.95rem;
+    }
+
+    .controls button {
+      padding: 0.5rem 1rem;
+      margin: 0.25rem;
+      background-color: #3498db;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+
+    .controls button:hover {
+      background-color: #2980b9;
+    }
+
+    footer {
+      text-align: center;
+      padding: 1rem;
+      font-size: 0.85rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>IoT Product Management Dashboard</h1>
+  </header>
+
+  <div class="container">
+    <div class="card device-list">
+      <h2>Connected Devices</h2>
+      <ul>
+        <li>Device 1 - Online</li>
+        <li>Device 2 - Offline</li>
+        <li>Device 3 - Online</li>
+      </ul>
+    </div>
+
+    <div class="card controls">
+      <h2>Controls</h2>
+      <button>Restart Device</button>
+      <button>Update Firmware</button>
+      <button>Shutdown</button>
+    </div>
+
+    <div class="card status-panel" style="flex: 1 1 100%;">
+      <h2>Status Panel</h2>
+      <p><strong>Last Update:</strong> 2025-09-04 14:30</p>
+      <p><strong>System Health:</strong> All systems nominal.</p>
+      <p><strong>Alerts:</strong> No critical alerts.</p>
+    </div>
+  </div>
+
+  <footer>
+    &copy; 2025 Your Company Name. All rights reserved.
+  </footer>
+
+</body>
+</html>
